@@ -1,0 +1,10 @@
+providers:
+  - Coverterror\PaymentOS\PaymentOSServiceProvider
+  - Workbench\App\Providers\WorkbenchServiceProvider
+
+workbench:
+  install: true
+  discovers:
+    config: true
+    web: true
+    api: true
